@@ -4,7 +4,7 @@ echo === Step: git init ===
 git init
 echo.
 echo === Step: git remote add origin ===
-git remote add origin git@github.com:svjr/convert_heic_2_jpg.git
+git remote add origin https://github.com/svjr/convert_heic_2_jpg.git
 echo.
 echo === Step: git add . ===
 git add .
