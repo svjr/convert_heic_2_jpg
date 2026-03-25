@@ -15,6 +15,10 @@ __pycache__/
 # Distribution
 *.zip
 
+# Scripts locais (não versionados)
+init_git.bat
+run_zip_creation.bat
+
 # IDE
 .vscode/
 .idea/
